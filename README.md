@@ -33,7 +33,9 @@ Simulator mesin parkir berbasis terminal yang ditulis menggunakan bahasa C denga
 
 ## Contoh Output
 
-Karcis Masuk :
+### Karcis Masuk (`output/karcis/karcis_001_123.txt`)
+
+```text
 =====================================
         KARCIS PARKIR ROBOPARK
 =====================================
