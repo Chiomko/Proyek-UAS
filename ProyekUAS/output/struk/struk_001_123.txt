@@ -1,0 +1,15 @@
+=====================================
+         STRUK PARKIR ROBOPARK
+=====================================
+No. Karcis : 001
+Plat Nomor : 123
+Kendaraan  : Motor
+Slot       : A1
+Jam Masuk  : 04:00
+Jam Keluar : 09:00
+Durasi     : 5 jam
+-------------------------------------
+Tarif Parkir : Rp 8000
+Tunai        : Rp 8000
+Kembali      : Rp 0
+=====================================
