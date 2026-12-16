@@ -33,9 +33,7 @@ Simulator mesin parkir berbasis terminal yang ditulis menggunakan bahasa C denga
 
 ## Contoh Output
 
-### Karcis Masuk (`output/karcis/karcis_001_123.txt`)
-
-```text
+### Karcis Masuk (output/karcis/karcis_001_123.txt)
 =====================================
         KARCIS PARKIR ROBOPARK
 =====================================
@@ -47,7 +45,6 @@ Jam Masuk  : 04:00
 =====================================
 
 ### Struk Keluar (output/struk/struk_001_123.txt)
-
 =====================================
          STRUK PARKIR ROBOPARK
 =====================================
@@ -64,10 +61,7 @@ Tunai        : Rp 8000
 Kembali      : Rp 0
 =====================================
 
----
-
 ## Cara Kompilasi dan Menjalankan
-
 Buka terminal di dalam folder ProyekUAS, lalu jalankan:
 gcc main.c denah.c operasi.c tarif.c berkas_txt.c -o robopark
 
@@ -76,6 +70,5 @@ Kemudian jalankan program:
 - Linux / macOS: ./robopark
 
 ## Pembuat
-
 - Fachjri Gibran (261131005)
 - Muhammad Ricwan (261131011)
