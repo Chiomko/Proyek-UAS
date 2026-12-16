@@ -33,7 +33,7 @@ Simulator mesin parkir berbasis terminal yang ditulis menggunakan bahasa C denga
 
 ## Contoh Output
 
-### Karcis Masuk (output/karcis/karcis_001_123.txt)
+### Karcis Masuk
     =====================================
             KARCIS PARKIR ROBOPARK
     =====================================
@@ -44,7 +44,7 @@ Simulator mesin parkir berbasis terminal yang ditulis menggunakan bahasa C denga
     Jam Masuk  : 04:00
     =====================================
 
-### Struk Keluar (output/struk/struk_001_123.txt)
+### Struk Keluar
     =====================================
              STRUK PARKIR ROBOPARK
     =====================================
