@@ -34,36 +34,36 @@ Simulator mesin parkir berbasis terminal yang ditulis menggunakan bahasa C denga
 ## Contoh Output
 
 ### Karcis Masuk (output/karcis/karcis_001_123.txt)
-=====================================
-        KARCIS PARKIR ROBOPARK
-=====================================
-No. Karcis : 001
-Plat Nomor : 123
-Kendaraan  : Motor
-Slot       : A1
-Jam Masuk  : 04:00
-=====================================
+    =====================================
+            KARCIS PARKIR ROBOPARK
+    =====================================
+    No. Karcis : 001
+    Plat Nomor : 123
+    Kendaraan  : Motor
+    Slot       : A1
+    Jam Masuk  : 04:00
+    =====================================
 
 ### Struk Keluar (output/struk/struk_001_123.txt)
-=====================================
-         STRUK PARKIR ROBOPARK
-=====================================
-No. Karcis : 001
-Plat Nomor : 123
-Kendaraan  : Motor
-Slot       : A1
-Jam Masuk  : 04:00
-Jam Keluar : 09:00
-Durasi     : 5 jam
--------------------------------------
-Tarif Parkir : Rp 8000
-Tunai        : Rp 8000
-Kembali      : Rp 0
-=====================================
+    =====================================
+             STRUK PARKIR ROBOPARK
+    =====================================
+    No. Karcis : 001
+    Plat Nomor : 123
+    Kendaraan  : Motor
+    Slot       : A1
+    Jam Masuk  : 04:00
+    Jam Keluar : 09:00
+    Durasi     : 5 jam
+    -------------------------------------
+    Tarif Parkir : Rp 8000
+    Tunai        : Rp 8000
+    Kembali      : Rp 0
+    =====================================
 
 ## Cara Kompilasi dan Menjalankan
 Buka terminal di dalam folder ProyekUAS, lalu jalankan:
-gcc main.c denah.c operasi.c tarif.c berkas_txt.c -o robopark
+    gcc main.c denah.c operasi.c tarif.c berkas_txt.c -o robopark
 
 Kemudian jalankan program:
 - Windows: .\robopark.exe
