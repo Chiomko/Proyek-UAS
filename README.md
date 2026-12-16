@@ -26,8 +26,10 @@ Simulator mesin parkir berbasis terminal yang ditulis menggunakan bahasa C denga
 
 ## Aturan Tarif Parkir
 
-- Motor: Jam ke-1 Rp 1.000 | Jam ke-2 & ke-3 Rp 1.500/jam | Jam ke-4 dst. Rp 2.000/jam | Maksimum per hari Rp 10.000
-- Mobil: Jam ke-1 Rp 3.000 | Jam ke-2 & ke-3 Rp 4.000/jam | Jam ke-4 dst. Rp 5.000/jam | Maksimum per hari Rp 30.000
+| Jenis Kendaraan | Jam ke-1 | Jam ke-2 & ke-3 | Jam ke-4 dst. | Maksimum per Hari |
+| :--- | :--- | :--- | :--- | :--- |
+| Motor | Rp 1.000 | Rp 1.500 / jam | Rp 2.000 / jam | Rp 10.000 |
+| Mobil | Rp 3.000 | Rp 4.000 / jam | Rp 5.000 / jam | Rp 30.000 |
 
 ## Contoh Output
 
