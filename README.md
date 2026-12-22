@@ -38,10 +38,10 @@ Simulator mesin parkir berbasis terminal yang ditulis menggunakan bahasa C denga
             KARCIS PARKIR ROBOPARK
     =====================================
     No. Karcis : 001
-    Plat Nomor : 123
-    Kendaraan  : Motor
+    Plat Nomor : DD1234AB
+    Kendaraan  : Mobil
     Slot       : A1
-    Jam Masuk  : 04:00
+    Jam Masuk  : 08:00
     =====================================
 
 ### Struk Keluar
@@ -49,20 +49,31 @@ Simulator mesin parkir berbasis terminal yang ditulis menggunakan bahasa C denga
              STRUK PARKIR ROBOPARK
     =====================================
     No. Karcis : 001
-    Plat Nomor : 123
-    Kendaraan  : Motor
+    Plat Nomor : DD1234AB
+    Kendaraan  : Mobil
     Slot       : A1
-    Jam Masuk  : 04:00
-    Jam Keluar : 09:00
+    Jam Masuk  : 08:00
+    Jam Keluar : 13:00
     Durasi     : 5 jam
     -------------------------------------
-    Tarif Parkir : Rp 8000
-    Tunai        : Rp 8000
-    Kembali      : Rp 0
+    Tarif Parkir : Rp 21000
+    Tunai        : Rp 50000
+    Kembali      : Rp 29000
+    =====================================
+
+### Laporan Harian
+    =====================================
+           LAPORAN HARIAN ROBOPARK
+    =====================================
+    Kendaraan masuk  : 2
+    Kendaraan keluar : 1
+    Masih parkir     : 1
+    Tingkat hunian   : 5%
+    Total pendapatan : Rp 21000
     =====================================
 
 ## Cara Kompilasi dan Menjalankan
-Buka terminal di dalam folder ProyekUAS, lalu jalankan:
+Buka terminal di dalam folder ProyekUAS (program harus dijalankan dari folder ini agar folder output/ ditemukan), lalu jalankan:
     gcc main.c denah.c operasi.c tarif.c berkas_txt.c -o robopark
 
 Kemudian jalankan program:
