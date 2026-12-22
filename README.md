@@ -74,7 +74,7 @@ Simulator mesin parkir berbasis terminal yang ditulis menggunakan bahasa C denga
 
 ## Cara Kompilasi dan Menjalankan
 Buka terminal di dalam folder ProyekUAS (program harus dijalankan dari folder ini agar folder output/ ditemukan), lalu jalankan:
-    gcc main.c denah.c operasi.c tarif.c berkas_txt.c -o robopark
+    clang main.c denah.c operasi.c tarif.c berkas_txt.c -o robopark
 
 Kemudian jalankan program:
 - Windows: .\robopark.exe
