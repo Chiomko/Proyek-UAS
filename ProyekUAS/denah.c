@@ -1,6 +1,6 @@
 #include <stdio.h>
 #include <string.h>
-#include "robopark.h"
+#include "RoboPark.h"
 
 void siapkan_denah(char denah[BARIS][KOLOM]) {
     for (int b = 0; b < BARIS; b++) {

@@ -1,7 +1,7 @@
 #include <stdio.h>
 #include <string.h>
 #include <ctype.h>
-#include "robopark.h"
+#include "RoboPark.h"
 
 static const char *NAMA1 = "Fachjri Gibran";
 static const char *NIM1  = "261131005";

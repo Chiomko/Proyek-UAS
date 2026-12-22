@@ -1,5 +1,5 @@
 #include <stdio.h>
-#include "robopark.h"
+#include "RoboPark.h"
 
 int main(void) {
     char denah[BARIS][KOLOM];
