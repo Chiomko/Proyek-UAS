@@ -14,7 +14,7 @@ void tampilkan_denah(char denah[BARIS][KOLOM]) {
     int terisi = 0;
 
     printf("\n============ DENAH PARKIR ============\n");
-    printf("       ");
+    printf("        ");
     for (int k = 0; k < KOLOM; k++) {
         printf(" %d  ", k + 1);
     }

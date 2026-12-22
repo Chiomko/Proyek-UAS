@@ -1,5 +1,22 @@
 #include <stdio.h>
+#include <stdlib.h>
 #include "RoboPark.h"
+
+// Membersihkan layar terminal (cls di Windows, clear di Linux/macOS)
+static void bersihkan_layar(void) {
+#ifdef _WIN32
+    system("cls");
+#else
+    system("clear");
+#endif
+}
+
+// Menunggu pengguna menekan Enter agar hasil di layar sempat dibaca
+static void tekan_enter(void) {
+    int c;
+    printf("\nTekan Enter untuk kembali ke menu...");
+    while ((c = getchar()) != '\n' && c != EOF);
+}
 
 int main(void) {
     char denah[BARIS][KOLOM];
@@ -10,6 +27,7 @@ int main(void) {
     siapkan_denah(denah);
 
     do {
+        bersihkan_layar();
         tampilkan_menu();
         pilihan = baca_angka("Pilih menu: ", 0, 6);
 
@@ -22,6 +40,8 @@ int main(void) {
             case 6: profil_pembuat(); break;
             case 0: printf("Mesin parkir dimatikan. Terima kasih!\n"); break;
         }
+
+        if (pilihan != 0) tekan_enter();
     } while (pilihan != 0);
 
     return 0;
