@@ -12,12 +12,13 @@ Simulator mesin parkir berbasis terminal yang ditulis menggunakan bahasa C denga
 - Cari Kendaraan: Melacak posisi slot, jenis kendaraan, dan jam masuk berdasarkan plat nomor.
 - Laporan Harian: Merekap kendaraan masuk, kendaraan keluar, jumlah yang masih parkir, tingkat hunian, dan total pendapatan ke output/laporan/laporan_harian.txt.
 - Profil Pembuat: Menampilkan identitas tim pengembang proyek.
+- Tampilan Bersih: Layar dibersihkan otomatis sebelum menu muncul dan program menunggu Enter setelah setiap aksi, sehingga hasil tidak menumpuk.
 
 ## Struktur Folder Proyek
 
 - ProyekUAS/
   - RoboPark.h: Header file (konstanta, struct Kendaraan & Rekap, deklarasi fungsi)
-  - main.c: Program utama (menu interaktif do-while & switch-case)
+  - main.c: Program utama (menu interaktif do-while & switch-case), pembersih layar, & jeda Enter
   - denah.c: Inisialisasi denah, tampilan grid 4x5, & pencarian slot/kendaraan
   - operasi.c: Validasi input, transaksi masuk/keluar, lacak kendaraan, & profil
   - tarif.c: Perhitungan durasi dan tarif parkir beserta batas maksimum harian
@@ -74,7 +75,7 @@ Simulator mesin parkir berbasis terminal yang ditulis menggunakan bahasa C denga
 
 ## Cara Kompilasi dan Menjalankan
 Buka terminal di dalam folder ProyekUAS (program harus dijalankan dari folder ini agar folder output/ ditemukan), lalu jalankan:
-    clang main.c denah.c operasi.c tarif.c berkas_txt.c -o robopark
+    gcc main.c denah.c operasi.c tarif.c berkas_txt.c -o robopark
 
 Kemudian jalankan program:
 - Windows: .\robopark.exe
